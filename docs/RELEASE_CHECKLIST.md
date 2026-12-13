@@ -9,7 +9,7 @@ The direct steps below produce the compiled plugin from the release tag.
 ```powershell
 git clone https://github.com/Nobody221126/NobodyMarketAdvisor.git
 Set-Location NobodyMarketAdvisor
-git checkout v0.4.3
+git checkout v0.4.4
 
 $game = 'C:\Games\Nobody'
 dotnet run --project tests/DailyRecommendations.Tests/DailyRecommendations.Tests.csproj -c Release

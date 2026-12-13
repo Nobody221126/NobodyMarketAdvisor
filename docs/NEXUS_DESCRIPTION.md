@@ -19,7 +19,7 @@ Please receive any pending orders and save before uninstalling.
 
 ## Source and support
 
-[Source code, license, and build instructions](https://github.com/Nobody221126/NobodyMarketAdvisor/tree/v0.4.3) are available on GitHub. The source-available license permits personal, non-commercial use. Contact StardrownValley for permission to redistribute the mod or publish a modified version.
+[Source code, license, and build instructions](https://github.com/Nobody221126/NobodyMarketAdvisor/tree/v0.4.4) are available on GitHub. The source-available license permits personal, non-commercial use. Contact StardrownValley for permission to redistribute the mod or publish a modified version.
 
 For bug reports, include your game build, BepInEx and mod versions, steps to reproduce, and relevant log lines.
 

@@ -5,7 +5,7 @@ using BepInEx.Unity.IL2CPP;
 
 namespace NobodyMarketAdvisor;
 
-[BepInPlugin("com.nobodymarketadvisor.plugin", "Nobody Market Advisor", "0.4.3")]
+[BepInPlugin("com.nobodymarketadvisor.plugin", "Nobody Market Advisor", "0.4.4")]
 public sealed class AdvisorPlugin : BasePlugin
 {
     internal static ManualLogSource Logger { get; private set; } = null!;
