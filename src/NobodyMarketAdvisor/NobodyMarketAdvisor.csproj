@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Version>0.4.3</Version>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <DebugSymbols Condition="'$(Configuration)' == 'Release'">false</DebugSymbols>
+    <GameDir Condition="'$(GameDir)' == ''">$(NOBODY_GAME_DIR)</GameDir>
+  </PropertyGroup>
+  <Target Name="CheckGameInstall" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(GameDir)/BepInEx/interop/Assembly-CSharp.dll')" Text="Set NOBODY_GAME_DIR or pass -p:GameDir to a game installation with generated interop." />
+  </Target>
+  <ItemGroup>
+    <EmbeddedResource Include="assets/market-shortcut.png" LogicalName="NobodyMarketAdvisor.market-shortcut.png" />
+    <Reference Include="$(GameDir)/BepInEx/core/BepInEx.Core.dll;$(GameDir)/BepInEx/core/BepInEx.Unity.IL2CPP.dll;$(GameDir)/BepInEx/core/Il2CppInterop.Runtime.dll;$(GameDir)/BepInEx/interop/Assembly-CSharp.dll;$(GameDir)/BepInEx/interop/Il2Cppmscorlib.dll;$(GameDir)/BepInEx/interop/UnityEngine.CoreModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.InputLegacyModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.UIModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.TextRenderingModule.dll;$(GameDir)/BepInEx/interop/UnityEngine.UI.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)/BepInEx/interop/Unity.Addressables.dll;$(GameDir)/BepInEx/interop/Unity.ResourceManager.dll;$(GameDir)/BepInEx/interop/UnityEngine.ImageConversionModule.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GameDir)/BepInEx/core/0Harmony.dll;$(GameDir)/BepInEx/interop/Newtonsoft.Json.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
